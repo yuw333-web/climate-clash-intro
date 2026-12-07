@@ -11,6 +11,7 @@ The game encourages players to learn about environmental challenges and explore 
 ## Play the Game
 
 **[Click here to play Climate Clash!](https://climate-clash-pve.vercel.app/)**
+[Read the Gameplay Guide](./gameplay.html)
 
 ## Game Features
 
