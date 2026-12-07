@@ -13,6 +13,12 @@ The game encourages players to learn about environmental challenges and explore 
 **[Click here to play Climate Clash!](https://climate-clash-pve.vercel.app/)**
 [Read the Gameplay Guide](./gameplay.html)
 
+## Gameplay Preview
+
+![Climate Clash Gameplay Screenshot](./1.png)
+
+*An example of a card battle in Climate Clash.*
+
 ## Game Features
 
 - Turn-based card battles
