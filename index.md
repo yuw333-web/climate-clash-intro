@@ -2,6 +2,19 @@
 
 *An educational card game about climate change and environmental sustainability.*
 
+## A Little CSE 29 Reference
+
+A small Hello World program in C:
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    printf("Hello, Climate Clash!\n");
+    return 0;
+}
+```
+
 ## About the Project
 
 Climate Clash is a browser-based, turn-based card game developed as part of a SYN 100 project at UC San Diego.
